@@ -1,3 +1,109 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// Clean, professional docs look
+// ─────────────────────────────
+
+// Smoother rendering
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+// Page title — clean, no decoration
+.page-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+// Explorer — tighter, cleaner
+.explorer {
+  font-size: 0.875rem;
+}
+
+// Content — better readability
+.center {
+  max-width: 720px;
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-top: 2rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-top: 1.75rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+  }
+
+  p, li {
+    line-height: 1.7;
+    color: var(--darkgray);
+  }
+
+  a {
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  // Code blocks
+  pre {
+    border-radius: 6px;
+    border: 1px solid var(--lightgray);
+  }
+
+  code {
+    font-size: 0.875em;
+  }
+
+  // Blockquotes
+  blockquote {
+    border-left: 3px solid var(--secondary);
+    padding-left: 1rem;
+    color: var(--gray);
+    font-style: normal;
+  }
+}
+
+// Footer — subtle
+footer {
+  opacity: 0.6;
+  font-size: 0.8rem;
+  &:hover {
+    opacity: 1;
+  }
+  transition: opacity 0.2s;
+}
+
+// Search — cleaner
+.search-bar {
+  border-radius: 6px;
+}
+
+// Breadcrumbs — subtle
+.breadcrumb-container {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+// Table of contents — subtle
+.toc {
+  font-size: 0.8rem;
+}
+
+// Remove decorative elements that add clutter
+.backlinks,
+.graph {
+  display: none;
+}
