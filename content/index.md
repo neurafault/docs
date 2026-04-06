@@ -4,15 +4,14 @@ title: Neurafault Docs
 
 # Neurafault Docs
 
-Research notes, methodology, and documentation for [Neurafault](https://neurafault.xyz) — an independent security research lab.
+Research notes, methodology, and documentation for [Neurafault](https://neurafault.xyz) — an independent AI security research lab.
 
 ## Sections
 
-- **Research Notes** — raw notes, work-in-progress analysis
-- **OWASP LLM Top 10** — deep dives into each vulnerability class
-- **Methodology** — attack frameworks and testing methodology
-- **Tools** — documentation for open-source tools
-- **Writeups** — CTF and HTB writeups
+- **[OWASP LLM Top 10](owasp-llm-top10/)** — deep dives into each vulnerability class
+- **[Methodology](methodology/)** — attack frameworks and testing methodology
+- **[Writeups](writeups/)** — CTF and HackTheBox writeups
+- **[Tools](tools/)** — documentation for open-source tools
 
 ## Links
 
